@@ -357,6 +357,11 @@ abstract class NavigationDrawerActivity(
                         openStatistics()
                     }
 
+                    R.id.nav_mcat_readiness -> {
+                        Timber.i("Navigating to MCAT readiness")
+                        startActivity(Intent(this, McatReadinessActivity::class.java))
+                    }
+
                     R.id.nav_settings -> {
                         Timber.i("Navigating to settings")
                         openSettings()

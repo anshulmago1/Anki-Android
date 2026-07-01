@@ -101,6 +101,11 @@ val collectionMethods =
         "getGraphPreferences" to { _ -> getGraphPreferencesRaw() },
         "setGraphPreferences" to { bytes -> setGraphPreferencesRaw(bytes) },
         "graphs" to { bytes -> graphsRaw(bytes) },
+        // MCAT readiness (fork addition): let the Statistics webview call the engine
+        "computeReadiness" to { bytes -> backend.computeReadinessRaw(bytes) },
+        "topicMastery" to { bytes -> backend.topicMasteryRaw(bytes) },
+        "pointsAtStakeOrder" to { bytes -> backend.pointsAtStakeOrderRaw(bytes) },
+        "getConfigJson" to { bytes -> backend.getConfigJsonRaw(bytes) },
         "getNotetypeNames" to { bytes -> getNotetypeNamesRaw(bytes) },
         "getDeckNames" to { bytes -> getDeckNamesRaw(bytes) },
         "getCsvMetadata" to { bytes -> getCsvMetadataRaw(bytes) },

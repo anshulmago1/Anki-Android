@@ -301,6 +301,14 @@
             >
         </activity>
 
+        <activity
+            android:name="com.ichi2.anki.McatReadinessActivity"
+            android:exported="false"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:parentActivityName=".DeckPicker"
+            />
+
+
         <!-- Context menu item name is the label, context is the system language -->
         <!-- Note: This appears to require that the target label is variable -->
         <activity-alias
