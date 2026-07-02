@@ -167,6 +167,7 @@ class McatReadinessActivity : AnkiActivity() {
     private fun shortTopic(id: String): String = if (id.isEmpty()) "—" else id.substringAfterLast("::").replace('_', ' ')
 
     companion object {
+        // <OUTLINE-GEN> generated from data/aamc_outline.json by analysis/gen_outline_maps.py -- do not edit by hand
         val SECTION_NAMES =
             mapOf(
                 "BB" to "Biological & Biochemical",
@@ -186,7 +187,7 @@ class McatReadinessActivity : AnkiActivity() {
                         "mcat::bb::metabolism" to 0.14f,
                         "mcat::bb::cell_biology" to 0.12f,
                         "mcat::bb::microbiology" to 0.06f,
-                        "mcat::bb::genetics" to 0.10f,
+                        "mcat::bb::genetics" to 0.1f,
                         "mcat::bb::organ_systems" to 0.16f,
                     ),
                 "CP" to
@@ -198,9 +199,9 @@ class McatReadinessActivity : AnkiActivity() {
                         "mcat::cp::acids_bases" to 0.12f,
                         "mcat::cp::electrochemistry" to 0.08f,
                         "mcat::cp::mechanics" to 0.12f,
-                        "mcat::cp::electrostatics_circuits" to 0.10f,
+                        "mcat::cp::electrostatics_circuits" to 0.1f,
                         "mcat::cp::optics_sound" to 0.08f,
-                        "mcat::cp::organic_chemistry" to 0.10f,
+                        "mcat::cp::organic_chemistry" to 0.1f,
                     ),
                 "PS" to
                     mapOf(
@@ -215,10 +216,11 @@ class McatReadinessActivity : AnkiActivity() {
                     ),
                 "CARS" to
                     mapOf(
-                        "mcat::cars::foundations_comprehension" to 0.30f,
-                        "mcat::cars::reasoning_within_text" to 0.30f,
-                        "mcat::cars::reasoning_beyond_text" to 0.40f,
+                        "mcat::cars::foundations_comprehension" to 0.3f,
+                        "mcat::cars::reasoning_within_text" to 0.3f,
+                        "mcat::cars::reasoning_beyond_text" to 0.4f,
                     ),
             )
+        // </OUTLINE-GEN>
     }
 }
